@@ -1,7 +1,7 @@
 # Awesome Hemorva
 
 A curated list of Hemorva resources: the framework, its website, skills,
-examples, and the Blood packages it builds on. Hemorva `0.1.0` is the first
+examples, and the Blood packages it builds on. Hemorva `0.1.1` is the first
 release meant for public use. It is still pre-1.0, and Blood's crypto and
 TLS remain unaudited.
 
@@ -16,7 +16,7 @@ TLS remain unaudited.
 From an empty Blood project:
 
 ```sh
-blood pkg add github:Hemorva-HQ/hemorva@v0.1.0
+blood pkg add github:Hemorva-HQ/hemorva@v0.1.1
 ```
 
 Copy the grants that `pkg add` prints into your `package.blood`. There is
